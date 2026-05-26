@@ -1,0 +1,52 @@
+.user-table-wrapper {
+  margin-top: 30px;
+  background: white;
+  border-radius: 20px;
+  padding: 24px;
+  border: 1px solid #eef2f7;
+}
+
+.table-header {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 20px;
+}
+
+.table-controls {
+  display: flex;
+  gap: 12px;
+}
+
+.table-controls input,
+.table-controls select {
+  padding: 12px;
+  border: 1px solid #cbd5e1;
+  border-radius: 10px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th {
+  text-align: left;
+  padding: 16px;
+  background: #f8fafc;
+}
+
+td {
+  padding: 16px;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.error-box {
+  padding: 20px;
+  text-align: center;
+  color: red;
+}
+
+.empty-state {
+  text-align: center;
+  padding: 30px;
+}
